@@ -91,17 +91,17 @@ Design rules that run through the code:
 
 ## Tech stack
 
-| Layer | Technology | Version |
-|---|---|---|
-| Mobile | Flutter | 3.47 (CI) |
-| Mobile | Dart SDK | ^3.8.1 |
-| Mobile | flutter_riverpod (state) | 2.6 |
-| Mobile | file_picker, csv, excel (statement import) | 10.3 / 6.0 / 4.0 |
-| Mobile | intl (Indian number formats), url_launcher | 0.20 / 6.3 |
-| Backend | Firebase Auth, Cloud Firestore (FlutterFire) | core 3.8 / auth 5.3 / firestore 5.6 |
-| Price job | Node.js, firebase-admin | 20 / 13 |
-| Tests | flutter_test, fake_cloud_firestore (app); Node test runner (price job) | fake_cloud_firestore 3.1 |
-| CI | GitHub Actions: app tests on pull requests; daily scheduled price job | - |
+| Layer | Technology |
+|---|---|
+| Mobile | Flutter |
+| Mobile | Dart SDK |
+| Mobile | flutter_riverpod (state) |
+| Mobile | file_picker, csv, excel (statement import) |
+| Mobile | intl (Indian number formats), url_launcher |
+| Backend | Firebase Auth, Cloud Firestore (FlutterFire) |
+| Price job | Node.js, firebase-admin |
+| Tests | flutter_test, fake_cloud_firestore (app); Node test runner (price job) |
+| CI | GitHub Actions: app tests on pull requests; daily scheduled price job |
 
 ## How we build
 
