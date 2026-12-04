@@ -1,4 +1,14 @@
+<p align="center">
+  <img src="docs/media/banner.jpg" alt="Protech Wallet: accounts, investments and bank statements in one place" width="100%">
+</p>
+
 # Protech Wallet
+
+<p>
+  <img alt="Status" src="https://img.shields.io/badge/Status-not_yet_released-6B7280">
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white">
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white">
+</p>
 
 A personal money book for India: your accounts, investments and bank statements in one place, with statements
 imported from a file you pick.
