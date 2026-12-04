@@ -1,0 +1,10 @@
+name: budget_split_sample
+description: Money in whole paise, exact splits and monthly category budgets, with tests. Showcase sample for Protech Wallet.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.8.0
+
+dev_dependencies:
+  test: ^1.25.0
